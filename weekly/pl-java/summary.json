@@ -1,12 +1,12 @@
 {
- "date": "2026-11-26",
- "offers": 883,
- "with_salary": 475,
- "with_salary_pct": 53.8,
- "without_salary": 408,
- "outside_poland_main_city": 32,
+ "date": "2026-11-30",
+ "offers": 853,
+ "with_salary": 460,
+ "with_salary_pct": 53.9,
+ "without_salary": 393,
+ "outside_poland_main_city": 31,
  "site": "justjoin.it",
  "category": "Java",
- "collected_utc": "2026-11-26T16:27:41Z",
+ "collected_utc": "2026-11-30T04:40:53Z",
  "page": "https://voiddo.com/data/java-jobs-poland-salaries/?src=github-pl-java"
 }
