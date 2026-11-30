@@ -1,12 +1,12 @@
 {
- "date": "2026-11-26",
- "offers": 310,
- "with_salary": 181,
- "with_salary_pct": 58.4,
- "without_salary": 129,
+ "date": "2026-11-30",
+ "offers": 284,
+ "with_salary": 156,
+ "with_salary_pct": 54.9,
+ "without_salary": 128,
  "outside_poland_main_city": 12,
  "site": "justjoin.it",
  "category": "JavaScript",
- "collected_utc": "2026-11-26T16:28:40Z",
+ "collected_utc": "2026-11-30T05:45:12Z",
  "page": "https://voiddo.com/data/javascript-jobs-poland-salaries/?src=github-pl-javascript"
 }
