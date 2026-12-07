@@ -1,12 +1,12 @@
 {
- "date": "2026-11-30",
- "offers": 1086,
- "with_salary": 573,
- "with_salary_pct": 52.8,
- "without_salary": 513,
+ "date": "2026-12-07",
+ "offers": 1094,
+ "with_salary": 584,
+ "with_salary_pct": 53.4,
+ "without_salary": 510,
  "outside_poland_main_city": 59,
  "site": "justjoin.it",
  "category": "Data",
- "collected_utc": "2026-11-30T05:45:43Z",
+ "collected_utc": "2026-12-07T04:46:16Z",
  "page": "https://voiddo.com/data/data-jobs-poland-salaries/?src=github-pl-data"
 }
